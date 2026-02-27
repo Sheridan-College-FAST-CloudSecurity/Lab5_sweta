@@ -1,0 +1,35 @@
+==========================================
+🚀 Starting Load Test
+==========================================
+URL: http://product-api-env.eba-abcdef.us-east-1.elasticbeanstalk.com/api/products
+Total Requests: 50
+Concurrent: 5
+==========================================
+Request 1: 106ms, Source: unknown
+Request 5: 120ms, Source: unknown
+Request 2: 127ms, Source: unknown
+Request 4: 119ms, Source: unknown
+Request 3: 111ms, Source: unknown
+Completed 5 requests...
+Completed 10 requests...
+Completed 15 requests...
+Completed 20 requests...
+Completed 25 requests...
+Completed 30 requests...
+Completed 35 requests...
+Completed 40 requests...
+Completed 45 requests...
+Completed 50 requests...
+==========================================
+✅ Load Test Complete
+Results saved to: load-test-results-20260227-133012.csv
+==========================================
+
+📊 SUMMARY STATISTICS:
+==========================================
+Total Requests: 50
+Average Response: 125.76ms
+Min Response: 37ms
+Max Response: 221ms
+Cache Hits:  (0%)
+Cache Misses:  (0%)
